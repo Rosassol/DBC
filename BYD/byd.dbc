@@ -1,0 +1,45 @@
+VERSION "1.0"
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    SIG_VALTYPE_
+    EV_DATA_
+    ENVVAR_DATA_
+
+BS_ :
+
+BU_: ECU_7E8 ECU_38C ECU_74B ECU_789
+
+// Temperaturas - ECU 7E8, PID 2111
+BO_ 2024 TEMPERATURA: 8 ECU_7E8
+SG_ Temperatura1 : 32|8@1+ (1,-40) [-40|215] "C" ECU_7E8
+SG_ Temperatura2 : 40|8@1+ (1,-40) [-40|215] "C" ECU_7E8
+SG_ Temperatura3 : 48|8@1+ (1,-40) [-40|215] "C" ECU_7E8
+SG_ Temperatura4 : 56|8@1+ (1,-40) [-40|215] "C" ECU_7E8
+
+// Tensão - ECU 38C, PID 01D5
+BO_ 908 TENSAO: 8 ECU_38C
+SG_ Tensao : 16|16@1+ (0.01,0) [0|500] "V" ECU_38C
+
+// Pedal Acelerador - ECU 74B, PID 0562, SUB 01
+BO_ 1875 ACELERADOR: 8 ECU_74B
+SG_ PedalAcelerador : 32|8@1+ (1,0) [0|255] "%" ECU_74B
+
+// Pedal Freio - ECU 74B, PID 0562, SUB 02
+BO_ 1876 FREIO: 8 ECU_74B
+SG_ PedalFreio : 32|8@1+ (1,0) [0|255] "%" ECU_74B
+
+// SOC Simples - ECU 789, PID 0462
+BO_ 1929 SOC: 8 ECU_789
+SG_ SOC_Simples : 32|8@1+ (1,0) [0|100] "%" ECU_789
+
+// SOC Actual - ECU 789, PID 0762
+BO_ 1930 SOC_Actual: 8 ECU_789
+SG_ SOC_Actual : 32|16@1+ (0.01,0) [0|100] "%" ECU_789
