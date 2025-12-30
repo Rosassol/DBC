@@ -1,0 +1,9 @@
+# Logs e outputs CAN
+*.txt
+*.csv
+output/
+
+# Ambientes virtuais
+venv/
+.venv/
+__pycache__/
