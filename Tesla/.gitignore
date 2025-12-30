@@ -1,3 +1,10 @@
-# Ambiente virtual
+# Logs CAN
+*.txt
+*.log
+
+# Outputs gerados
+output/
+*.csv
+
+# Poetry / venv
 .venv/
-venv/
