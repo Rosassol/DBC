@@ -110,7 +110,7 @@ Isso garante que o processamento continue mesmo com logs grandes e imperfeitos.
 No terminal:
 
 ```bash
-python decode_can.py
+python3 decodeTesla.py
 ```
 
 Ao final, será exibido:
